@@ -46,6 +46,12 @@ On a clean machine (the spare laptop or a fresh VM snapshot):
 3. Start a cloud session on the repo and confirm `godot --version` works there.
 4. Fix what broke here, and update the guide.
 
+## Related projects
+
+- **[Fuetazo](https://github.com/Muxumuscode/fuetazo-beta)**: the action game this template began in. An early version plays in your browser.
+
+Everything else I'm building is on [projects.maxmetrics.org](https://projects.maxmetrics.org).
+
 ## Publishing
 
 Copy this folder's contents to a new GitHub repo, then Settings, General, tick **Template repository**.
